@@ -25,11 +25,12 @@ Check that it worked by running any tool with `--help`, for example `aliaz --hel
 
 Every tool documents its commands and options in its own `--help`; the pages below explain what each tool is for.
 
-| Tool                                         | What it is                                |
-| -------------------------------------------- | ----------------------------------------- |
-| [herdrinator](src/lib/herdrinator/README.md) | tmuxinator-style workspaces for herdr     |
-| [dotty](src/lib/dotty/README.md)             | a stow-style dotfiles manager             |
-| [aliaz](src/lib/aliaz/README.md)             | manage, search and generate shell aliases |
+| Tool                                         | What it is                                                                                                                        |
+| -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| [herdrinator](src/lib/herdrinator/README.md) | tmuxinator-style workspaces for herdr                                                                                             |
+| [dotty](src/lib/dotty/README.md)             | a stow-style dotfiles manager                                                                                                     |
+| [aliaz](src/lib/aliaz/README.md)             | manage, search and generate shell aliases                                                                                         |
+| [scrubby](src/lib/scrubby/README.md)         | Clean git repositories: discard staged, unstaged and untracked work, delete local branches gone from the remote, sweep many repos |
 
 <!-- tools:end -->
 

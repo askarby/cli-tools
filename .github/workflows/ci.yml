@@ -44,6 +44,14 @@ jobs:
       test-paths: src/lib/aliaz
       smoke-args: --help
 
+  scrubby:
+    uses: ./.github/workflows/tool-pipeline.yml
+    with:
+      tool: scrubby
+      lint-paths: src/tools/scrubby.ts src/lib/scrubby
+      test-paths: src/lib/scrubby
+      smoke-args: --help
+
   shared:
     uses: ./.github/workflows/tool-pipeline.yml
     with:
